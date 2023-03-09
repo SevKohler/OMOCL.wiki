@@ -5,7 +5,7 @@
 Use span instead to encode colors.
 | Archetype                                                                        | CKM           | archetype status     |
 |----------------------------------------------------------------------------------|---------------|------------|
-| [Body height v2](https://ckm.openehr.org/ckm/archetypes/1013.1.3210)             | international | $$\color{green}{published}$$  |
+| [Body height v2](https://ckm.openehr.org/ckm/archetypes/1013.1.3210)             | international | $$<span style="color:green">asdasdasd</span>    green}{published}$$  |
 | [Blood pressure v2](https://ckm.openehr.org/ckm/archetypes/1013.1.3574)          | international |  $$\color{green}{published}$$  |
 | [Body temperature v2](https://ckm.openehr.org/ckm/archetypes/1013.1.2796)        | international |  $$\color{green}{published}$$  |
 | [Body weight v2](https://ckm.openehr.org/ckm/archetypes/1013.1.2960)             | international |  $$\color{green}{published}$$  |
