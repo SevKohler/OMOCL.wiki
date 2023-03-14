@@ -2,7 +2,7 @@
 
 
 # Currently supported mappings and status:
-Use span instead to encode colors.
+
 | Archetype                                                                        | CKM           | archetype status     |
 |----------------------------------------------------------------------------------|---------------|------------|
 | [Body height v2](https://ckm.openehr.org/ckm/archetypes/1013.1.3210)             | international |  $$\color{green}{published}$$   |
