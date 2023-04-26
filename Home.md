@@ -1,6 +1,7 @@
 # Railroad diagram:
 
-[OMOCL.pdf](https://github.com/SevKohler/OMOCL/files/11334294/OMOCL.pdf)
+
+![OMOCL](https://user-images.githubusercontent.com/5692615/234616225-0c013d2d-4c3d-4e20-af1e-987d8ee5eb3f.svg)
 
 # Currently supported mappings and status:
 
