@@ -3,11 +3,16 @@
 
 # Syntax tables
 
+**WIP**
+
 Header = type name in OMOCL
 
 left column = OMOCL field name
 
 right column = CDM field names
+
+
+![Syntax tables](https://user-images.githubusercontent.com/5692615/236228612-8fb76d80-9328-4f83-a264-bc015a045333.svg)
 
 
 
