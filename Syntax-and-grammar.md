@@ -3,7 +3,7 @@
 
 # Syntax tables
 
-**WIP**
+### **WIP**
 
 Header = type name in OMOCL
 
