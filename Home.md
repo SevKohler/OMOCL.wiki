@@ -12,12 +12,13 @@
 | [Device_v1](https://ckm.openehr.org/ckm/archetypes/1013.1.17)                    | international |  $$\color{green}{published}$$  |
 | [Device_summary_v0](https://ckm.openehr.org/ckm/archetypes/1013.1.2381)          | international |  $$\color{white}{revision}$$    |
 | [Dosage_v1](https://ckm.openehr.org/ckm/archetypes/1013.1.2751)                  | international |  $$\color{red}{deprecated}$$ |
-| [Dosage_v2](https://ckm.highmed.org/ckm/archetypes/1246.145.1689)                | international |  $$\color{green}{published}$$ |
+| [Dosage_v2](https://ckm.openehr.org/ckm/archetypes/1013.1.5948)                  | international |  $$\color{green}{published}$$ |
 | [Laboratory_test_analyte_v1](https://ckm.openehr.org/ckm/archetypes/1013.1.2881) | international |  $$\color{green}{published}$$  |
 | [Laboratory test result_v1](https://ckm.openehr.org/ckm/archetypes/1013.1.2191)  | international |  $$\color{green}{published}$$  |
 | [Medication v1](https://ckm.openehr.org/ckm/archetypes/1013.1.123)               | international |  $$\color{green}{published}$$  |
 | [Medication statement v0](https://ckm.openehr.org/ckm/archetypes/1013.1.4949)    | international | $$\color{grey}{draft}$$      |
 | [Medication_order_v2](https://ckm.openehr.org/ckm/archetypes/1013.1.3124)        | international | $$\color{red}{deprecated}$$  |
+| [Medication_order_v3](https://ckm.openehr.org/ckm/archetypes/1013.1.5946)        | international | $$\color{green}{published}$$  |
 | [Pulse_v2](https://ckm.openehr.org/ckm/archetypes/1013.1.4295)                   | international |  $$\color{green}{published}$$  |
 | [Problem_diagnosis_v1](https://ckm.openehr.org/ckm/archetypes/1013.1.169)        | international |  $$\color{green}{published}$$  |
 | [Procedure v1](https://ckm.openehr.org/ckm/archetypes/1013.1.204)                | international |  $$\color{green}{published}$$  |
