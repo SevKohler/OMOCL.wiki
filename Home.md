@@ -1,31 +1,189 @@
 # Currently supported mappings and status:
 
-| Archetype                                                                        | CKM           | archetype status     |
-|----------------------------------------------------------------------------------|---------------|------------|
-| [Body height v2](https://ckm.openehr.org/ckm/archetypes/1013.1.3210)             | international |  $$\color{green}{published}$$   |
-| [Blood pressure v2](https://ckm.openehr.org/ckm/archetypes/1013.1.3574)          | international |  $$\color{green}{published}$$  |
-| [Body temperature v2](https://ckm.openehr.org/ckm/archetypes/1013.1.2796)        | international |  $$\color{green}{published}$$  |
-| [Body weight v2](https://ckm.openehr.org/ckm/archetypes/1013.1.2960)             | international |  $$\color{green}{published}$$  |
-| [Body_mass_index_v2](https://ckm.openehr.org/ckm/archetypes/1013.1.2893)         | international |  $$\color{green}{published}$$  |
-| [Clinical frailty scale v1](https://ckm.openehr.org/ckm/archetypes/1013.1.4691)  | international |  $$\color{green}{published}$$  |
-| [Death_summary_v0](https://ckm.openehr.org/ckm/archetypes/1013.1.5605)           | international |  $$\color{blue}{review}$$    |
-| [Device_v1](https://ckm.openehr.org/ckm/archetypes/1013.1.17)                    | international |  $$\color{green}{published}$$  |
-| [Device_summary_v0](https://ckm.openehr.org/ckm/archetypes/1013.1.2381)          | international |  $$\color{white}{revision}$$    |
-| [Dosage_v1](https://ckm.openehr.org/ckm/archetypes/1013.1.2751)                  | international |  $$\color{red}{deprecated}$$ |
-| [Dosage_v2](https://ckm.openehr.org/ckm/archetypes/1013.1.5948)                  | international |  $$\color{green}{published}$$ |
-| [Laboratory_test_analyte_v1](https://ckm.openehr.org/ckm/archetypes/1013.1.2881) | international |  $$\color{green}{published}$$  |
-| [Laboratory test result_v1](https://ckm.openehr.org/ckm/archetypes/1013.1.2191)  | international |  $$\color{green}{published}$$  |
-| [Medication v1](https://ckm.openehr.org/ckm/archetypes/1013.1.123)               | international |  $$\color{green}{published}$$  |
-| [Medication statement v0](https://ckm.openehr.org/ckm/archetypes/1013.1.4949)    | international | $$\color{grey}{draft}$$      |
-| [Medication_order_v2](https://ckm.openehr.org/ckm/archetypes/1013.1.3124)        | international | $$\color{red}{deprecated}$$  |
-| [Medication_order_v3](https://ckm.openehr.org/ckm/archetypes/1013.1.5946)        | international | $$\color{green}{published}$$  |
-| [Pulse_v2](https://ckm.openehr.org/ckm/archetypes/1013.1.4295)                   | international |  $$\color{green}{published}$$  |
-| [Problem_diagnosis_v1](https://ckm.openehr.org/ckm/archetypes/1013.1.169)        | international |  $$\color{green}{published}$$  |
-| [Procedure v1](https://ckm.openehr.org/ckm/archetypes/1013.1.204)                | international |  $$\color{green}{published}$$  |
-| [Pregnancy_status_v0](https://ckm.openehr.org/ckm/archetypes/1013.1.6192)        | international | $$\color{pink}{predraft}$$    |
-| [Pulse_oximetry_v1](https://ckm.openehr.org/ckm/archetypes/1013.1.3084)          | international |  $$\color{green}{published}$$  |
-| [Respiration v2](https://ckm.openehr.org/ckm/archetypes/1013.1.4218)             | international |  $$\color{green}{published}$$  |
-| [Specimen_v1](https://ckm.openehr.org/ckm/archetypes/1013.1.331)                 | international |  $$\color{green}{published}$$  |
-| [Tobacco_smoking_summary_v1](https://ckm.openehr.org/ckm/archetypes/1013.1.2466) | international |  $$\color{white}{revision}$$   |
-| [person_data.v0](https://ckm.highmed.org/ckm/archetypes/1246.145.1223)           | highmed       |  $$\color{grey}{draft}$$  |
-
+| Class          | Archetype                             | CKM           | Archetype Status                  |
+|----------------|---------------------------------------|---------------|-----------------------------------|
+| ACTION         | Health_education_v1                   | international | $$\color{green}{published}$$       |
+| ACTION         | Medication_v1                         | international | $$\color{green}{published}$$       |
+| ACTION         | Procedure_v1                          | international | $$\color{green}{published}$$       |
+| ACTION         | Service_v1                            | international | $$\color{green}{published}$$       |
+| ADMIN_ENTRY    | Translation_requirements_v1           | international | $$\color{green}{published}$$       |
+| CLUSTER        | Symptom_sign_v2                       | international | $$\color{green}{published}$$       |
+| CLUSTER        | Therapeutic_direction_v1              | international | $$\color{green}{published}$$       |
+| CLUSTER        | Tnm_v1                                | international | $$\color{green}{published}$$       |
+| CLUSTER        | Tnm-pathological_v1                   | international | $$\color{green}{published}$$       |
+| CLUSTER        | Address_v1                            | international | $$\color{green}{published}$$       |
+| CLUSTER        | Adverse_reaction_event_v1             | international | $$\color{green}{published}$$       |
+| CLUSTER        | Anatomical_location_circle_v1         | international | $$\color{green}{published}$$       |
+| CLUSTER        | Anatomical_location_relative_v2       | international | $$\color{green}{published}$$       |
+| CLUSTER        | Anatomical_location_v1                | international | $$\color{green}{published}$$       |
+| CLUSTER        | Boston_bowel_preparation_scale_v1     | international | $$\color{green}{published}$$       |
+| CLUSTER        | Clinical_evidence_v1                  | international | $$\color{green}{published}$$       |
+| CLUSTER        | Ctcae_v1                              | international | $$\color{green}{published}$$       |
+| CLUSTER        | Device_v1                             | international | $$\color{green}{published}$$       |
+| CLUSTER        | [Dosage_v1](https://ckm.openehr.org/ckm/archetypes/1013.1.2751)                             | international | $$\color{green}{deprecated}$$       |
+| CLUSTER        | [Dosage_v2](https://ckm.openehr.org/ckm/archetypes/1013.1.5948)                             | international | $$\color{red}{published}$$       |
+| CLUSTER        | Education_record_v1                   | international | $$\color{green}{published}$$       |
+| CLUSTER        | Exam_v2                               | international | $$\color{green}{published}$$       |
+| CLUSTER        | Family_prevalence_v1                  | international | $$\color{green}{published}$$       |
+| CLUSTER        | Genomic_conversion_variant_v1         | international | $$\color{green}{published}$$       |
+| CLUSTER        | Genomic_copy_number_variant_v1        | international | $$\color{green}{published}$$       |
+| CLUSTER        | Genomic_deletion_insertion_variant_v1 | international | $$\color{green}{published}$$       |
+| CLUSTER        | Genomic_deletion_variant_v1           | international | $$\color{green}{published}$$       |
+| CLUSTER        | Genomic_duplication_variant_v1        | international | $$\color{green}{published}$$       |
+| CLUSTER        | Genomic_insertion_variant_v1          | international | $$\color{green}{published}$$       |
+| CLUSTER        | Genomic_inversion_variant_v1          | international | $$\color{green}{published}$$       |
+| CLUSTER        | Genomic_repeated_sequence_variant_v1  | international | $$\color{green}{published}$$       |
+| CLUSTER        | Genomic_substitution_variant_v1       | international | $$\color{green}{published}$$       |
+| CLUSTER        | Genomic_variant_result_v1             | international | $$\color{green}{published}$$       |
+| CLUSTER        | Housing_record_v1                     | international | $$\color{green}{published}$$       |
+| CLUSTER        | Imaging_exam                          | international | $$\color{green}{published}$$       |
+| CLUSTER        | Imaging_exam_cervix                   | international | $$\color{green}{published}$$       |
+| CLUSTER        | Imaging_exam_fallopian_tube           | international | $$\color{green}{published}$$       |
+| CLUSTER        | Imaging_exam_foetus                   | international | $$\color{green}{published}$$       |
+| CLUSTER        | Imaging_exam_gestational_sac          | international | $$\color{green}{published}$$       |
+| CLUSTER        | Imaging_exam_ovary                    | international | $$\color{green}{published}$$       |
+| CLUSTER        | Imaging_exam_rectouterine_pouch       | international | $$\color{green}{published}$$       |
+| CLUSTER        | Information_resource_v1               | international | $$\color{green}{published}$$       |
+| CLUSTER        | Inspired_oxygen_v1                    | international | $$\color{green}{published}$$       |
+| CLUSTER        | Interpreter_request_v1                | international | $$\color{green}{published}$$       |
+| CLUSTER        | Item_transport_v1                     | international | $$\color{green}{published}$$       |
+| CLUSTER        | Knowledge_base_reference_v1           | international | $$\color{green}{published}$$       |
+| CLUSTER        | Laboratory_test_analyte_v1            | international | $$\color{green}{published}$$       |
+| CLUSTER        | Language_v1                           | international | $$\color{green}{published}$$       |
+| CLUSTER        | Media_file                            | international | $$\color{green}{published}$$       |
+| CLUSTER        | Occupation_record_v1                  | international | $$\color{green}{published}$$       |
+| CLUSTER        | Oocyte_specimen                       | international | $$\color{green}{published}$$       |
+| CLUSTER        | Organisation_v1                       | international | $$\color{green}{published}$$       |
+| CLUSTER        | Person_v1                             | international | $$\color{green}{published}$$       |
+| CLUSTER        | Problem_qualifier_v2                  | international | $$\color{green}{published}$$       |
+| CLUSTER        | Range_of_motion_v1                    | international | $$\color{green}{published}$$       |
+| CLUSTER        | Reference_sequence_v1                 | international | $$\color{green}{published}$$       |
+| CLUSTER        | Religion_v1                           | international | $$\color{green}{published}$$       |
+| CLUSTER        | Service_direction_v1                  | international | $$\color{green}{published}$$       |
+| CLUSTER        | Specimen_container_v1                 | international | $$\color{green}{published}$$       |
+| CLUSTER        | Specimen_v1                           | international | $$\color{green}{published}$$       |
+| CLUSTER        | Structured_name_v1                    | international | $$\color{green}{published}$$       |
+| EVALUATION     | Tobacco_smoking_summary_v1            | international | $$\color{green}{published}$$       |
+| EVALUATION     | Advance_care_directive_v2             | international | $$\color{green}{published}$$       |
+| EVALUATION     | Advance_intervention_decisions_v1     | international | $$\color{green}{published}$$       |
+| EVALUATION     | Adverse_reaction_risk_v1              | international | $$\color{green}{published}$$       |
+| EVALUATION     | Adverse_reaction_risk_v2              | international | $$\color{green}{published}$$       |
+| EVALUATION     | Alcohol_consumption_summary_v1        | international | $$\color{green}{published}$$       |
+| EVALUATION     | Art_cycle_summary_v1                  | international | $$\color{green}{published}$$       |
+| EVALUATION     | Cause_of_death_v1                     | international | $$\color{green}{published}$$       |
+| EVALUATION     | Clinical_synopsis_v1                  | international | $$\color{green}{published}$$       |
+| EVALUATION     | Communication_capability_v1           | international | $$\color{green}{published}$$       |
+| EVALUATION     | Contraceptive_summary_v1              | international | $$\color{green}{published}$$       |
+| EVALUATION     | Contraindication_v1                   | international | $$\color{green}{published}$$       |
+| EVALUATION     | [Death_summary_v0](https://ckm.openehr.org/ckm/archetypes/1013.1.5605)                       | international | $$\color{green}{published}$$       |
+| EVALUATION     | [Device_summary_v0](https://ckm.openehr.org/ckm/archetypes/1013.1.2381)                    | international | $$\color{grey}{revision}$$       |
+| EVALUATION     | Differential_diagnoses_v1             | international | $$\color{green}{published}$$       |
+| EVALUATION     | Education_summary_v1                  | international | $$\color{green}{published}$$       |
+| EVALUATION     | Ethnicity_v1                          | international | $$\color{green}{published}$$       |
+| EVALUATION     | Exclusion_global_v1                   | international | $$\color{green}{published}$$       |
+| EVALUATION     | Exclusion_specific_v1                 | international | $$\color{green}{published}$$       |
+| EVALUATION     | Financial_summary_v1                  | international | $$\color{green}{published}$$       |
+| EVALUATION     | Gender_v1                             | international | $$\color{green}{published}$$       |
+| EVALUATION     | Goal_v1                               | international | $$\color{green}{published}$$       |
+| EVALUATION     | Health_risk_v1                        | international | $$\color{green}{published}$$       |
+| EVALUATION     | Housing_summary_v1                    | international | $$\color{green}{published}$$       |
+| EVALUATION     | Last_menstrual_period_v1              | international | $$\color{green}{published}$$       |
+| EVALUATION     | Medication_summary_v1                 | international | $$\color{green}{published}$$       |
+| EVALUATION     | Menstruation_summary_v1               | international | $$\color{green}{published}$$       |
+| EVALUATION     | Obstetric_summary_v1                  | international | $$\color{green}{published}$$       |
+| EVALUATION     | Occupation_summary_v1                 | international | $$\color{green}{published}$$       |
+| EVALUATION     | Precaution_v1                         | international | $$\color{green}{published}$$       |
+| EVALUATION     | Problem_diagnosis_v1                  | international | $$\color{green}{published}$$       |
+| EVALUATION     | Reason_for_encounter_v1               | international | $$\color{green}{published}$$       |
+| EVALUATION     | Recommendation_v2                     | international | $$\color{green}{published}$$       |
+| EVALUATION     | Smokeless_tobacco_summary_v1          | international | $$\color{green}{published}$$       |
+| EVALUATION     | Social_network_v1                     | international | $$\color{green}{published}$$       |
+| EVALUATION     | Specimen_summary_v1                   | international | $$\color{green}{published}$$       |
+| EVALUATION     | Substance_use_summary_v1              | international | $$\color{green}{published}$$       |
+| EVALUATION     | Tobacco_smoking_summary_v1            | international | $$\color{green}{reassess}$$        |
+| INSTRUCTION    | Therapeutic_item_order_v1             | international | $$\color{green}{published}$$       |
+| INSTRUCTION    | [Medication_order_v2](https://ckm.openehr.org/ckm/archetypes/1013.1.3124)                   | international | $$\color{red}{deprecated}$$       |
+| INSTRUCTION    | [Medication_order_v3](https://ckm.openehr.org/ckm/archetypes/1013.1.5946)                   | international | $$\color{green}{published}$$       |
+| INSTRUCTION    | [Medication_statement_v0](https://ckm.openehr.org/ckm/archetypes/1013.1.4949)               | international | $$\color{blue}{review}$$       |
+| OBSERVATION    | Acvpu_v1                              | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Age_assertion_v1                      | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Apgar_v2                              | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Asa_status_v1                         | international | $$\color{green}{published}$$       |
+| OBSERVATION    | [Blood pressure v2](https://ckm.openehr.org/ckm/archetypes/1013.1.3210)                     | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Body_height_v2                        | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Body_mass_index_v2                    | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Body_segment_circumference_v1         | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Body_segment_discrepancy_v1           | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Body_segment_length_v1                | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Body_surface_area_v1                  | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Body_temperature_v2                   | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Body_weight_v2                        | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Braden_scale_v1                       | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Bvc_v1                                | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Capillary_refill_v1                   | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Cgas_v1                               | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Charlson_comorbidity_index_v2         | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Clinical_frailty_scale_v1             | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Clinical_frailty_scale2_v1            | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Cormack_lehane_v1                     | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Cpax_v1                               | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Crb_65_v1                             | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Curb_65_v1                            | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Demo_v1                               | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Ecg_result_v1                         | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Ecog_v1                               | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Esas_r_v1                             | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Exam_v1                               | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Exposure_screening_v1                 | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Fetal_biometry_v1                     | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Fluid_balance_v1                      | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Fluid_input_v1                        | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Fluid_output_v1                       | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Four_a_test_v1                        | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Glasgow_coma_scale_v1                 | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Glasgow_outcome_scale_extended_v1     | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Head_circumference_v1                 | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Height_v2                             | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Hip_circumference_v1                  | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Hirsutism_scales_v1                   | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Imaging_exam_result_v1                | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Investigation_screening_v1            | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Ipss_v1                               | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Karnofsky_performance_status_scale_v1 | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Laboratory_test_result_v1             | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Lenke_classification_v1               | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Malnutrition_screening_tool_v1        | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Management_screening_v1               | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Mayo_score_v1                         | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Medication_screening_v1               | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Menstrual_diary_v1                    | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Menstruation_v1                       | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Modified_rankin_scale_v1              | international | $$\color{green}{published}$$       |
+| OBSERVATION    | News_uk_rcp_v1                        | international | $$\color{green}{published}$$       |
+| OBSERVATION    | News2_v1                              | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Nine_hole_peg_test_v1                 | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Nyha_heart_failure_v1                 | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Paced_auditory_serial_addition_test_v1| international | $$\color{green}{published}$$       |
+| OBSERVATION    | Pasi_score_v1                         | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Pf_ratio_v1                           | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Pregnancy_status_v0                   | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Problem_screening_v1                  | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Procedure_screening_v1                | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Progress_note_v1                      | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Pulse_oximetry_v1                     | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Pulse_v2                              | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Qsofa_score_v1                        | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Respiration_v2                        | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Revised_cardiac_risk_index_v1         | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Simplified_tanner_whitehouse_3_v1     | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Social_context_screening_v1           | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Spirometry_result_v2                  | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Story_v1                              | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Substance_use_screening_v1            | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Symptom_sign_screening_v1             | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Tanner_v1                             | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Testicular_volume_v1                  | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Timed_25_foot_walk_v1                 | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Urinalysis_v1                         | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Waist_circumference_v1                | international | $$\color{green}{published}$$       |
+| OBSERVATION    | Ygtss_revised_v1                      | international | $$\color{green}{published}$$       |
