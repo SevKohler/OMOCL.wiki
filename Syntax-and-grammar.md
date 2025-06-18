@@ -1,5 +1,5 @@
 # Railroad diagram
-![image][railroad.png](https://github.com/SevKohler/OMOCL/blob/develop/docs/wiki-images/railroad.png)
+![image](https://github.com/SevKohler/OMOCL/blob/develop/docs/wiki-images/railroad.png)
 
 # Syntax tables 
 
