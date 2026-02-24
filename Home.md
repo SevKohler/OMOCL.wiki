@@ -20,8 +20,8 @@
 | CLUSTER        | Clinical_evidence_v1                  | international | $$\color{green}{published}$$       |
 | CLUSTER        | Ctcae_v1                              | international | $$\color{green}{published}$$       |
 | CLUSTER        | Device_v1                             | international | $$\color{green}{published}$$       |
-| CLUSTER        | [Dosage_v1](https://ckm.openehr.org/ckm/archetypes/1013.1.2751)                             | international | $$\color{green}{deprecated}$$       |
-| CLUSTER        | [Dosage_v2](https://ckm.openehr.org/ckm/archetypes/1013.1.5948)                             | international | $$\color{red}{published}$$       |
+| CLUSTER        | [Dosage_v1](https://ckm.openehr.org/ckm/archetypes/1013.1.2751)                             | international | $$\color{red}{deprecated}$$       |
+| CLUSTER        | [Dosage_v2](https://ckm.openehr.org/ckm/archetypes/1013.1.5948)                             | international | $$\color{green}{published}$$       |
 | CLUSTER        | Education_record_v1                   | international | $$\color{green}{published}$$       |
 | CLUSTER        | Exam_v2                               | international | $$\color{green}{published}$$       |
 | CLUSTER        | Family_prevalence_v1                  | international | $$\color{green}{published}$$       |
